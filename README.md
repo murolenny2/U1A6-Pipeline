@@ -113,3 +113,8 @@ El dashboard debe mostrar:
 - Umbral calculado automáticamente.
 - Indicador LINEA / NO LINEA.
 - Registro de datos en archivo CSV.
+## Telemetría
+
+El ESP32 transmite datos mediante puerto serial USB a 115200 baudios utilizando el formato:
+
+t_ms,s1,s2
