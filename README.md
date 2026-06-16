@@ -118,3 +118,6 @@ El dashboard debe mostrar:
 El ESP32 transmite datos mediante puerto serial USB a 115200 baudios utilizando el formato:
 
 t_ms,s1,s2
+## Calibración
+
+El sistema permite capturar referencias BLANCO y NEGRO para calcular automáticamente los umbrales de detección de línea.
