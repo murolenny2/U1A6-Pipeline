@@ -1,0 +1,16 @@
+{
+  "calibration_date": "2026-06-16",
+  "sensor_1": {
+    "channel": "s",
+    "min_line": 35,
+    "max_floor": 1002,
+    "threshold": 519,
+    "adc_resolution_bits": 10,
+    "adc_range": [0, 1023]
+  },
+  "sampling": {
+    "period_ms": 50,
+    "frequency_hz": 20
+  },
+  "notes": "Parametros obtenidos a partir del archivo U1A6_sample.csv para deteccion de linea mediante sensor IR."
+}
